@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #755555 50%, #795d99 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+h1 {
+    color: #fffbfb;
+    margin-bottom: 10px;
+    font-size: 35px;
+}
+
+.calculator {
+    background: rgb(49, 24, 24);
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+}
+
+.display {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 28px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    text-align: right;
+    background: #f5f5f5;
+    color: #333;
+    font-weight: bold;
+}
+
+.display:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.btn {
+    padding: 15px 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.number-btn {
+    background: #f0f0f0;
+    color: #333;
+    border: 2px solid #e0e0e0;
+}
+
+.number-btn:hover {
+    background: #e0e0e0;
+}
+
+.operator-btn {
+    background: #1d295e;
+    color: white;
+}
+
+.operator-btn:hover {
+    background: #0c164e;
+}
+
+.equals-btn {
+    background: #48bb78;
+    color: white;
+    grid-column: span 2;
+}
+
+.equals-btn:hover {
+    background: #38a169;
+}
+
+.clear-btn {
+    background: #881818;
+    color: white;
+}
+
+.clear-btn:hover {
+    background: #5c2a2a;
+}
+
+.delete-btn {
+    background: #a75e23;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #613111;
+}
+
+.decimal-btn {
+    background: #f0f0f0;
+    color: #333;
+    border: 2px solid #e0e0e0;
+}
+
+.decimal-btn:hover {
+    background: #e0e0e0;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    
+    .calculator {
+        padding: 10px;
+    }
+    
+    .display {
+        font-size: 24px;
+        padding: 12px;
+        margin-bottom: 10px;
+    }
+    
+    .buttons {
+        gap: 6px;
+    }
+    
+    .btn {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+}
